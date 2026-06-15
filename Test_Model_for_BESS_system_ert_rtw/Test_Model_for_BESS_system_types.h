@@ -1,0 +1,27 @@
+//
+// Academic License - for use in teaching, academic research, and meeting
+// course requirements at degree granting institutions only.  Not for
+// government, commercial, or other organizational use.
+//
+// File: Test_Model_for_BESS_system_types.h
+//
+// Code generated for Simulink model 'Test_Model_for_BESS_system'.
+//
+// Model version                  : 1.2
+// Simulink Coder version         : 25.1 (R2025a) 21-Nov-2024
+// C/C++ source code generated on : Wed Jan 14 12:17:37 2026
+//
+// Target selection: ert.tlc
+// Embedded hardware selection: Custom Processor->Custom
+// Code generation objectives: Unspecified
+// Validation result: Not run
+//
+#ifndef Test_Model_for_BESS_system_types_h_
+#define Test_Model_for_BESS_system_types_h_
+#endif                                 // Test_Model_for_BESS_system_types_h_
+
+//
+// File trailer for generated code.
+//
+// [EOF]
+//
