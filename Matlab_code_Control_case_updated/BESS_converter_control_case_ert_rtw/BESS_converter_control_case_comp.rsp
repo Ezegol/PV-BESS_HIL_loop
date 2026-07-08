@@ -1,0 +1,7 @@
+﻿-I"C:\Users\victo\Desktop\UM documents\Fall 2025\ECE 4600\Matlab_code_Control_case"
+-I"C:\Users\victo\Desktop\UM documents\Fall 2025\ECE 4600\Matlab_code_Control_case\BESS_converter_control_case_ert_rtw"
+-I"C:\Program Files\MATLAB\R2025a\extern\include"
+-I"C:\Program Files\MATLAB\R2025a\simulink\include"
+-I"C:\Program Files\MATLAB\R2025a\rtw\c\src"
+-I"C:\Program Files\MATLAB\R2025a\rtw\c\src\ext_mode\common"
+-I"C:\Program Files\MATLAB\R2025a\rtw\c\ert"
